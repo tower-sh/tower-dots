@@ -1,0 +1,94 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock#date",
+        "clock"
+    ],
+    "modules-right": [
+        "hyprland/language",
+        "backlight",
+        "pulseaudio",
+        "cpu",
+        "memory",
+        "temperature",
+        "battery",
+        "network"
+    ],
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate"
+    },
+    "clock": {
+        "format": "{:%I:%M %p}",
+        "tooltip": false
+    },
+    "hyprland/language": {
+        "format": "{short}"
+    },
+    "backlight": {
+        "format": "\uf185 {percent}%",
+        "on-scroll-up": "brightnessctl set 5%+",
+        "on-scroll-down": "brightnessctl set 5%-"
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "\uf026 mute",
+        "format-icons": {
+            "default": [
+                "\uf027",
+                "\uf028"
+            ]
+        },
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+    },
+    "cpu": {
+        "format": "cpu {usage}%",
+        "interval": 3
+    },
+    "memory": {
+        "format": "ram {percentage}%",
+        "interval": 3
+    },
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-charging": "\uf0e7 {capacity}%",
+        "format-icons": [
+            "\uf244",
+            "\uf243",
+            "\uf242",
+            "\uf241",
+            "\uf240"
+        ],
+        "states": {
+            "warning": 25,
+            "critical": 12
+        }
+    },
+    "network": {
+        "format-wifi": "\uf1eb",
+        "format-ethernet": "eth",
+        "format-disconnected": "\uf071",
+        "tooltip-format-wifi": "{essid} {signalStrength}%"
+    },
+    "temperature": {
+        "critical-threshold": 85,
+        "format": "{temperatureC}\u00b0",
+        "tooltip": false,
+        "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",
+        "input-filename": "temp1_input"
+    },
+    "clock#date": {
+        "format": "{:%a, %d %b}",
+        "tooltip": false
+    }
+}
