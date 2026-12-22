@@ -195,6 +195,7 @@ smartmontools
 sof-firmware
 spectacle
 starship
+stow
 sudo
 swaync
 sysfsutils
