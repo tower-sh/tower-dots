@@ -151,5 +151,5 @@ hl.layer_rule({ name = "waybar-blur", match = { namespace = "waybar" }, blur = t
 -- шпалери (awww)
 hl.on("hyprland.start", function()
     hl.exec_cmd("awww-daemon")
-    hl.exec_cmd("sh -c 'sleep 1 && awww img ~/Pictures/Wallpapers/wp98756.jpg --transition-type none'")
+    hl.exec_cmd("sh -c 'sleep 1 && awww img ~/Pictures/Wallpapers/abstract-blue.jpg --transition-type none'")
 end)
