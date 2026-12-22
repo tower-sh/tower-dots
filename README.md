@@ -49,4 +49,4 @@ Configs are copied by hand for now. Planned: an install script and Stow support.
 
 ## Credits
 
-Wallpaper: "Abstract background with black, white, and blue" by Am ([@mahathirr](https://unsplash.com/@mahathirr)) on Unsplash, used under the [Unsplash License](https://unsplash.com/license).
+Wallpaper: ["Abstract background with black, white, and blue"](https://unsplash.com/photos/abstract-background-with-black-white-and-blue-ZV4DKkFDF54) by Am ([@mahathirr](https://unsplash.com/@mahathirr)) on Unsplash, used under the [Unsplash License](https://unsplash.com/license).
