@@ -24,6 +24,16 @@ Dark, minimal Hyprland desktop on EndeavourOS. Configs, package lists and a wall
 
 Tested on an ASUS Zenbook 14 (UX3405MA), 2880x1800 @ 120 Hz. Display settings may need adjusting on other hardware.
 
+## Gallery
+
+**Lock screen (hyprlock)**
+
+![Lock screen](screenshots/lock.png)
+
+**Terminal file manager (yazi)**
+
+![Yazi file manager](screenshots/yazi.png)
+
 ## Keybinds
 
 `Super` is the Windows key.
