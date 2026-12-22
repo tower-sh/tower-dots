@@ -32,7 +32,7 @@ cd ~/tower-dots
 ./install.sh
 ```
 
-The script installs the packages, links the configs with [GNU Stow](https://www.gnu.org/software/stow/) and copies the greetd config to `/etc/greetd/`.
+The script installs the packages, links the configs with [GNU Stow](https://www.gnu.org/software/stow/) and copies the greetd config to `/etc/greetd/`. It changes system files, so read it before running.
 
 Stow never overwrites existing files. If it reports conflicts, move the listed files away and run it again. To link a single app, for example `stow -v kitty`.
 
