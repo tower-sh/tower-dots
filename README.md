@@ -24,28 +24,38 @@ Dark, minimal Hyprland desktop on EndeavourOS. Configs, package lists and a wall
 
 Tested on an ASUS Zenbook 14 (UX3405MA), 2880x1800 @ 120 Hz. Display settings may need adjusting on other hardware.
 
-## Layout
-
-Each folder is one app and mirrors the home directory, so it can be linked with GNU Stow later.
-
-- `hypr/`, `waybar/`, `rofi/`, `swaync/`, `kitty/`, `starship/`, `zsh/`: app configs
-- `wallpapers/`: wallpaper, installed to `~/Pictures/Wallpapers/`
-- `system/`: system files outside `~` (greetd config goes to `/etc/greetd/`)
-- `screenshots/`: images used in this README
-- `packages-pacman.txt`, `packages-aur.txt`: explicitly installed packages
-
-## Packages
+## Install
 
 ```bash
-sudo pacman -S --needed - < packages-pacman.txt
-yay -S --needed $(cat packages-aur.txt)
+git clone https://github.com/tower-sh/tower-dots.git ~/tower-dots
+cd ~/tower-dots
+./install.sh
 ```
+
+The script installs the packages, links the configs with [GNU Stow](https://www.gnu.org/software/stow/) and copies the greetd config to `/etc/greetd/`.
+
+Stow never overwrites existing files. If it reports conflicts, move the listed files away and run it again. To link a single app, for example `stow -v kitty`.
 
 `supergfxctl` in the AUR list is an ASUS-specific tool. Skip it on other hardware.
 
+## Layout
+
+Each folder is one app and mirrors the home directory, so Stow can link it into place.
+
+- `hypr/`, `waybar/`, `rofi/`, `swaync/`, `kitty/`, `starship/`, `zsh/`: app configs
+- `wallpapers/`: wallpaper, linked into `~/Pictures/Wallpapers/`
+- `system/`: system files outside `~` (greetd config goes to `/etc/greetd/`)
+- `screenshots/`: images used in this README
+- `packages-pacman.txt`, `packages-aur.txt`: explicitly installed packages
+- `install.sh`: installs packages, runs Stow, installs the greetd config
+
 ## Status
 
-Configs are copied by hand for now. Planned: an install script and Stow support.
+The install script has not been tested on a fresh installation yet.
+
+## License
+
+Configs and scripts: MIT, see `LICENSE`. The wallpaper is covered by the Unsplash License.
 
 ## Credits
 
