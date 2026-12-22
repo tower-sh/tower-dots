@@ -24,6 +24,28 @@ Dark, minimal Hyprland desktop on EndeavourOS. Configs, package lists and a wall
 
 Tested on an ASUS Zenbook 14 (UX3405MA), 2880x1800 @ 120 Hz. Display settings may need adjusting on other hardware.
 
+## Keybinds
+
+`Super` is the Windows key.
+
+| Keys | Action |
+|---|---|
+| `Super + Q` | Terminal (kitty) |
+| `Super + C` | Close window |
+| `Super + E` | File manager (Dolphin) |
+| `Super + R` / `Super + Space` | App launcher (rofi) |
+| `Super + V` | Toggle floating |
+| `Super + P` | Pseudotile |
+| `Super + J` | Toggle split direction |
+| `Super + Arrows` | Move focus |
+| `Super + 1-9` | Switch workspace |
+| `Super + Shift + 1-9` | Move window to workspace |
+| `Super + Shift + S` | Screenshot of a selected area to clipboard |
+| `Super + L` | Lock screen (hyprlock) |
+| `Super + B` | Toggle Waybar |
+| `Super + N` | Notification center (swaync) |
+| Fn media keys | Volume, mic mute, screen and keyboard backlight |
+
 ## Install
 
 ```bash
