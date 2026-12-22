@@ -1,0 +1,40 @@
+add_newline = true
+
+format = "$directory$git_branch$git_status$character"
+
+[directory]
+style = "white"
+
+[git_branch]
+style = "white"
+
+[git_status]
+style = "white"
+
+[character]
+success_symbol = "[❯](white)"
+error_symbol = "[❯](red)"
+
+[cmd_duration]
+disabled = true
+
+[username]
+disabled = true
+
+[hostname]
+disabled = true
+
+[nodejs]
+disabled = true
+
+[python]
+disabled = true
+
+[rust]
+disabled = true
+
+[golang]
+disabled = true
+
+[docker_context]
+disabled = true
