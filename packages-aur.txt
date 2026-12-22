@@ -1,0 +1,10 @@
+bibata-cursor-theme
+otf-geist
+pom
+powershell-bin
+supergfxctl
+whitesur-cursor-theme-git
+whitesur-gtk-theme-git
+whitesur-icon-theme-git
+xmind
+zen-browser-bin
