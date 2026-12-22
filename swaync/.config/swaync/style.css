@@ -1,0 +1,18 @@
+* { font-family: "Inter", "JetBrainsMono Nerd Font Propo", sans-serif; font-size: 13px; }
+.control-center { background: rgba(18,18,22,0.93); border-radius: 18px; border: 1px solid rgba(255,255,255,0.06); color: rgba(190,190,198,0.9); }
+.notification-row { outline: none; background: transparent; }
+.notification { background: rgba(24,24,28,0.78); border-radius: 14px; border: 1px solid rgba(255,255,255,0.06); margin: 6px 8px; padding: 4px; color: rgba(190,190,198,0.9); }
+.notification-content { background: transparent; padding: 8px; }
+.summary { font-weight: 600; color: rgba(205,205,212,0.95); }
+.body { color: rgba(150,150,158,0.9); }
+.close-button { background: rgba(255,255,255,0.08); color: rgba(190,190,198,0.9); border-radius: 50%; }
+.widget-title { margin: 10px 12px; font-size: 15px; color: rgba(205,205,212,0.95); }
+.widget-title > button { background: rgba(255,255,255,0.07); border-radius: 10px; color: rgba(190,190,198,0.9); padding: 2px 10px; }
+.widget-dnd { margin: 4px 12px; color: rgba(170,170,180,0.9); }
+.widget-menubar { margin: 6px 12px; }
+.widget-menubar button { background: rgba(255,255,255,0.06); border-radius: 12px; color: rgba(170,170,180,0.9); padding: 6px 12px; margin-right: 6px; }
+.widget-menubar button:hover { background: rgba(255,255,255,0.11); }
+.widget-menubar button.active { background: rgba(120,120,135,0.45); color: rgba(215,215,222,0.95); }
+.widget-buttons > flowbox > flowboxchild > button { background: rgba(255,255,255,0.06); border-radius: 12px; color: rgba(170,170,180,0.9); font-size: 18px; min-height: 44px; margin: 3px; }
+.widget-buttons > flowbox > flowboxchild > button:hover { background: rgba(255,255,255,0.11); }
+.per-app-volume { background: transparent; padding: 4px 12px; }
