@@ -1,0 +1,89 @@
+@theme "/dev/null"
+
+configuration {
+    modi: "drun,run";
+    show-icons: false;
+    drun-display-format: "{name}";
+}
+
+* {
+    font: "Inter 14";
+    bg: #18181cbf;
+    bg-alt: #ffffff12;
+    bg-sel: #ffffff1f;
+    fg: #c8c8cd;
+    fg-dim: #82828a;
+    border-c: #ffffff1f;
+    background-color: transparent;
+    text-color: @fg;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    location: north;
+    anchor: north;
+    y-offset: 8em;
+    width: 34%;
+    background-color: @bg;
+    border: 1px;
+    border-color: @border-c;
+    border-radius: 1.2em;
+}
+
+mainbox {
+    padding: 0.7em;
+    spacing: 0.5em;
+    children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+    padding: 0.7em 0.9em;
+    border-radius: 0.8em;
+    background-color: @bg-alt;
+    children: [ "entry" ];
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "Search";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines: 6;
+    columns: 1;
+    dynamic: true;
+    fixed-height: false;
+    scrollbar: false;
+    spacing: 0.2em;
+}
+
+element {
+    padding: 0.55em 0.8em;
+    border-radius: 0.7em;
+    background-color: transparent;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @bg-sel;
+    text-color: @fg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    highlight: bold;
+}
