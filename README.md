@@ -14,7 +14,7 @@ Dark, minimal Hyprland desktop on EndeavourOS. Configs, package lists and a wall
 | Launcher | rofi |
 | Notifications | swaync |
 | Lock / idle / night light | hyprlock, hypridle, hyprsunset |
-| Wallpaper | awww |
+| Wallpaper | awww, [abstract-blue](https://unsplash.com/photos/abstract-background-with-black-white-and-blue-ZV4DKkFDF54) |
 | Terminal | kitty |
 | Font | JetBrainsMono Nerd Font |
 | Cursor | WhiteSur |
